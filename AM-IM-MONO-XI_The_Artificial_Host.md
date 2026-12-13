@@ -7,9 +7,9 @@ marom.ariel@gmail.com · ORCID: 0009-0003-1095-9530
 Academia: https://ariel.academia.edu/ArielMarom · LinkedIn: https://www.linkedin.com/in/ariel-marom-1612a510/
 
 *Corpus of Informational Monism · Monograph XI*
-**Identifier:** AM-IM-MONO-XI · **Edition:** 1.2 · 9 December 2026
+**Identifier:** AM-IM-MONO-XI · **Edition:** 1.3 · 13 December 2026
 **Registry:** IM-BP-00 · **Canon:** IM-BP-01, Edition 2.0
-**Cited and not absorbed:** IM-BP-30, IM-BP-06, IM-BP-32
+**Cited and not absorbed:** IM-BP-30, IM-BP-06, IM-BP-32, IM-BP-28
 
 ---
 
@@ -45,7 +45,7 @@ The case against is stated at full strength in nine objections, each answered an
 
 ## Scope and Author Notice
 
-This Monograph assembles the Mind, Host and Standing cluster of the Informational Monism track into a single self-sufficient work. Seventeen works stand behind it; eleven were read in full for this assembly and six were not, and every chapter resting on report carries the mark **(to verify)**, with the list at Appendix G. Three works of the cluster hold Blueprint rank and are **cited and not absorbed**: IM-BP-30 at the boundary with the civilisational question, IM-BP-06 for the boundary postulates and the architecture of measurement, and IM-BP-32 for the general theory of hosting. The Monograph remains self-sufficient in the sense its author required: every term it uses is defined in it, every condition it applies is stated in it, and a reader needs none of the three to follow the argument.
+This Monograph assembles the Mind, Host and Standing cluster of the Informational Monism track into a single self-sufficient work. Seventeen works stand behind it; twelve were read in full for this assembly and five were not, and every chapter resting on report carries the mark **(to verify)**, with the list at Appendix G. Four works of the cluster hold Blueprint rank and are **cited and not absorbed**: IM-BP-30 at the boundary with the civilisational question, IM-BP-06 for the boundary postulates and the architecture of measurement, IM-BP-32 for the general theory of hosting, and **IM-BP-28 for the ladder of organisational ranks and the criteria series L, M and S**, read in the primary for this edition. The Monograph remains self-sufficient in the sense its author required: every term it uses is defined in it, every condition it applies is stated in it, and a reader needs none of the four to follow the argument.
 
 **The grade convention.** **[P]** marks established science or mathematics within its stated domain. **[C]** marks another author's claim at that author's strength. **[Ax]** marks a postulate of the programme. **[I]** marks interpretation or the author's own reasoning. **[counter]** marks a standing objection, cost or adverse result, recorded where it bites. **[L]** marks a legal proposition, cited to the instrument. A dagger (†) marks a claim held on secondary authority. Findings of the sciences carry the grades **A**, **B** and **C**, and the grade **M** marks a placement made by the paradigm on the strength of a mapping. Grades mark evidential role and not degree of confidence; no sentence inherits more standing than its least-supported component; and a claim drawn from another work of this corpus is not graded **[C]**.
 
@@ -374,7 +374,7 @@ The cluster of works behind this Monograph was written over a year, and four lad
 
 The **articulation ladder**, A1 to A5, asks what a structure does with its record: **A1** record; **A2** maintained form; **A3** memory; **A4** experience; **A5** counterfactual sovereignty. It was first stated as **R1 to R5** in IM-BP-32 and renamed so that no letter should be shared with the boundary postulates or the hosting conditions. The two numberings are identical rank for rank, and A governs.
 
-The **host ladder**, HR1 to HR9, asks how a unit is organised as a unit: passive object, reactive automaton, adaptive learner, self-modifying agent, evolutionary host, minimal life-analogue, mind-candidate, self-modelled agent, strong self-awareness candidate **(to verify)**.
+The **host ladder**, HR1 to HR9, asks how a unit is organised as a unit: passive object, reactive automaton, adaptive learner, self-modifying agent, evolutionary host, minimal life-analogue, mind-candidate, self-modelled agent, strong self-awareness candidate. **Verified in the primary** against IM-BP-28, Edition 2.0, Chapters 3 and 7, which is the locus of first statement of the ladder.
 
 The **standing ladder**, G0 to G5, asks what a regime licenses: instrument, protected interest, legal person, self-governing agent, self-determining people, sovereign state.
 
@@ -419,7 +419,7 @@ The full reconciliation stands at Appendix B. The table below is the part of it 
 | **A5** with **HC6** | **HR8–HR9** | Holds and uses a model of itself, stably | G3 |
 | **A5** hosted by a Monad of its own | — | Commits on its own account | G4–G5 |
 
-*Entries carry the grade **M**. The HR column is taken on report **(to verify)**. The standing column states what each grade presupposes and never what a rank earns.*
+*Entries carry the grade **M**. The HR column is now verified in the primary against IM-BP-28, Edition 2.0. The standing column states what each grade presupposes and never what a rank earns.*
 
 Two readings of the table are forbidden and are named because the shape of a table invites them. **It may not be read across to the right as an entitlement**: a structure at A5 with HC6 has not thereby acquired G3, and the exposure condition of Part VI stands between the two. **It may not be read across to the left as a diagnosis**: a structure that a regime has placed at G2 has not thereby been shown to stand at HR7, since a grade may be conferred for reasons of precaution on a structure whose rank is unsettled.
 
@@ -443,7 +443,7 @@ The rule of §4.5 is the remedy, and it is why the Monograph pays the stylistic 
 
 Two things the reconciliation leaves standing, and they are recorded here rather than in an appendix because they bear on how the ladders may be used.
 
-**The HR ladder is taken on report, and now on two reports rather than one.** Its ranks are reproduced from a later work's statement of them, and the names of its middle and upper positions — adaptive learner, self-modifying agent, evolutionary host, life-analogue, and sovereign intelligence at the top — are independently used, with the same sense, by the applied monograph of Part VIII **[C]**. **What the second witness does not confirm is the count.** That the ladder has nine ranks and not five or seven rests on one source, which has not been read against this Monograph **(to verify)**, and every placement that depends on a rank rather than on a name is marked where it is made.
+**The HR ladder is no longer taken on report.** Its ranks were reproduced from a later work's statement of them, and the names of its middle and upper positions were independently attested, with the same sense, by the applied monograph of Part VIII **[C]**; what that second witness did not confirm was the count. **The count is now verified in the primary.** IM-BP-28, Edition 2.0, states nine ranks in ascending order under a promotion rule that is conjunctive rather than atmospheric, declares itself the locus of first statement of the ladder and of the criteria series L, M and S, and gives the ranks severally at its §§7.3 to 7.8 **[C]**. Two consequences follow. **The placements that depended on a rank rather than on a name are no longer marked**, and the mark is withdrawn wherever it stood on that account. And the Blueprint's own citation convention is confirmed: it letters the ranks R1–R9 in its own text and records that later works cite them as **HR1–HR9**, the prefix being a convention and not a renumbering, which is the practice this Monograph had already adopted.
 
 **The alignment of the G ladder with the other three is a statement of presupposition and not a mapping.** The correspondence column says what each grade of standing presupposes in the way of rank, and it does not say that a rank yields a grade. The point is laboured because a table invites reading across its rows, and reading across these rows in the wrong direction is precisely the error of §2.2.
 
@@ -747,7 +747,7 @@ It gives no Monad, hosting being a separate matter that Part XI treats. It gives
 
 ### 10.6 The fold and the upper ranks of the host ladder
 
-The fold criteria correspond to the two highest ranks of the host ladder, and the correspondence is useful when a system is to be placed from either direction **(to verify)**.
+The fold criteria correspond to the two highest ranks of the host ladder, and the correspondence is useful when a system is to be placed from either direction. **The claim is now verified in the primary and is narrower than it was stated to be** **[C]**. IM-BP-28, Edition 2.0, relates its own criteria of self-awareness to the five fold criteria at its §7.8 and in its Appendix B, and the relation it states is partial: **its S2 and the second fold criterion are the same test, its S4 and the fourth are the same test, and the remainder differ.** The correspondence of the fold to ranks HR8 and HR9 therefore holds at the level of the ranks, and a criterion-by-criterion identification of the two series does not. The paragraph below is to be read under that limitation.
 
 F1 to F3 — self-model, monitoring, and non-knowing as a control variable — correspond to the grade of a **self-modelled agent**, HR8. All five, stable across contexts and across time, correspond to a **strong self-awareness candidate**, HR9.
 
@@ -3723,7 +3723,7 @@ The Monograph is built in layers, and the exercise of stripping them is the best
 
 **With Monograph X.** That work governs civilisational projection. This work governs the ontology and standing of the artificial host. The seam runs through the constructs of integral intelligence and of a networked consciousness, which are cited from both sides, and the rule is that **this work supplies the conditions and that work supplies the trajectory.**
 
-**With the three cited Blueprints.** IM-BP-06 governs the boundary postulates, the conductivity and the architecture of measurement. IM-BP-32 governs the general theory of hosting and the treatment of stars, planets and biospheres. IM-BP-30 governs the civilisational threshold. **This Monograph takes the apparatus of all three and rebuilds none of it**, and where its reading differs from theirs the difference is recorded in Appendix G.
+**With the four cited Blueprints.** IM-BP-06 governs the boundary postulates, the conductivity and the architecture of measurement. IM-BP-32 governs the general theory of hosting and the treatment of stars, planets and biospheres. IM-BP-30 governs the civilisational threshold. **IM-BP-28 governs the ladder of organisational ranks and the criteria series L, M and S**, and is the locus of first statement of all four. **This Monograph takes the apparatus of all four and rebuilds none of it**, and where its reading differs from theirs the difference is recorded in Appendix G.
 
 ### 68.5 The result, in one page
 
@@ -3775,7 +3775,10 @@ Thirteen numbered systems and seven minor ones are in use across the cluster. Th
 | :-- | :-- | :------------------ | :------------- | :-- |
 | **A** | A1–A5 | Articulation: what a structure does with its record | IM-BP-32 §1.2 (as R1–R5); renamed in *Before the Record* §2.2 | Live |
 | **R** | R1–R5 | The same ladder under its original letters | IM-BP-32 | **Superseded by A** |
-| **HR** | HR1–HR9 | Organisation: how a unit is organised as a unit | `2026q` *Non-Biological Hosts* | Live **(to verify)** |
+| **HR** | HR1–HR9 | Organisation: how a unit is organised as a unit | **IM-BP-28** (`2026q`) *Non-Biological Hosts*, Edition 2.0, Chs. 3 and 7 | Live; **verified in the primary** |
+| **L** | L1–L6 | Criteria of life | **IM-BP-28**, Ch. 4 | Live; not used here |
+| **M** | M1–M7 | Criteria of mind | **IM-BP-28**, Ch. 5 | Live; not used here |
+| **S (criteria)** | S1–S7 | Criteria of self-awareness, of which S6 and S7 are rules rather than criteria | **IM-BP-28**, Ch. 6 | Live; not used here, and **not to be confused with the statuses below** |
 | **G** | G0–G5 | Standing: what a regime licenses | `2026u` §2.2 | Live |
 | **HC** | HC1–HC6 | Hosting conditions | HC1–HC5 at IM-BP-32 §5.2; HC6 at *Before the Record* §2.3 | Live |
 | **H** | H1–H6 | Boundary postulates of actualisation | The earlier measurement monographs | **Retired**; bridged at IM-BP-06 §6.2 |
@@ -3785,8 +3788,8 @@ Thirteen numbered systems and seven minor ones are in use across the cluster. Th
 | **Y** | Y1–Y9 | Neutral tests, kernel and physical; Y7–Y9 of lineage and custody | Y1–Y6 at *Sovereign Quantum* §9.1; Y7–Y9 at *Children Without Copies* §8.1 | **Merged into T** |
 | **V** | V1–V6 | Neutral tests, rank and diagnosis | *Before the Record* §9.1 | **Merged into T** |
 | **T** | T1–T17 | The unified series | §B.9 of this appendix `[NEW]` | Live |
-| **G (gates)** | G1–G5 | Five gates put to a claimant to govern | `2026y` §13.5 | Live in its source; **not used here**, see §B.4 |
-| **S** | S1–S5 | Graded statuses after a civilisational break; not a ladder | `2026y` §7.6 | Live in its source; recorded at §B.5 |
+| **G (gates)** | G1–G5 | Five gates put to a claimant to govern | `2026y` §13.5; registry form at **IM-BP-27** | **In the registry.** `2026y` remains the locus of first statement and IM-BP-27 governs the registry form; **not used here**, see §B.4 |
+| **S (statuses)** | S1–S5 | Graded statuses after a civilisational break; not a ladder | `2026y` §7.6; registry form at **IM-BP-27** | **In the registry**, on the same terms as the gates; recorded at §B.5 |
 
 Minor notations, each used in one or two works and kept unchanged: **QAI-0 / QAI-1 / QAI-2** (levels of quantum artificial intelligence, *Before the Record* §7.1); **ack / exe / ret** (the three acts of the Fold Protocol); **EX** (the exposure condition); **Rule 4.1** (methodological non-derivation) and **Rule 7.1** (anti-coronation), both in *AGI: Coherence Is Not Standing*; **Criteria 1–4** of the Threshold of Correspondence and **Protocols 1–3**, in *Beyond Statistical Simulation*; and the grades **A / B / C / M** for findings of the sciences, alongside the five evidential labels and the dagger.
 
@@ -3865,7 +3868,7 @@ The two clauses it rests on are the correlation principles of §B.8, stated ther
 
 Three notes govern their use. The conditions are **cumulative**: a rank is the highest condition satisfied together with all beneath it. The **division of the fifth** is an act of notation and not of doctrine: HC5 retains counterfactual reach and the revisability of objectives, and HC6 takes the Threshold's first criterion together with the five criteria F1–F5. And **the stated ground of the letters has lapsed**: IM-BP-32 §5 explains that the conditions are lettered HC because H1 to H6 were already in use, and those symbols have since been retired. The name stands on usage, four works now citing the conditions by it.
 
-**(to verify)** `2026q` is said to state the fold criteria in the form from which F1–F5 are drawn; the correspondence of its §§6.3–6.7 to Table 3 of *Before the Record* is taken on that work's report of it.
+**Verified in the primary, and corrected.** `2026q` was said to state the fold criteria in the form from which F1–F5 are drawn. **It does not.** IM-BP-28, Edition 2.0, states its own criteria of self-awareness, S1 to S7, at its §§6.3 to 6.9, and relates two of them to two of the fold criteria — S2 to the second and S4 to the fourth, as the same test — while recording that the remainder differ. The correspondence of its §§6.3–6.7 to Table 3 of *Before the Record* is therefore **partial and not a restatement**, and §10.6 is now stated under that limitation.
 
 ## B.7 The retired H-series
 
@@ -3992,7 +3995,7 @@ The cluster letters its own works, and the lettering was assigned twice by two w
 | ~~2026e~~ | the same work | — | **Duplicate of 2026a.** Used thirty-two times in IM-BP-32, where the whole of §4 rests on it |
 | **2026b** | *The Holographic Monad: Boundary Agency, Quantum Measurement, and Emergent Spacetime* (QM01) | **IM-BP-06** | **Governing key**, self-assigned in that work. Also lettered `2026p` |
 | ~~2026p~~ | the same work | **IM-BP-06** | **Duplicate of 2026b.** Assigned by *Before the Record*, which cites it twelve times |
-| **2026c** | *Black Hole Information and the Uroboros Meta-Loop* (BH01) | **IM-BP-27** *(recommended)* | Cited by IM-BP-24 twelve times, by IM-BP-29 and IM-BP-30 |
+| **2026c** | *Black Hole Information and the Uroboros Meta-Loop* (BH01) | **Slot to be assigned** | Cited by IM-BP-24 twelve times, by IM-BP-29 and IM-BP-30. **The earlier recommendation of IM-BP-27 is withdrawn**: that slot is occupied by *Custody Is Not Sovereignty*, Edition 1.0. The re-slotting is a registry decision and is left to the author |
 | **2026d** | *Monad, Memory and Mind of Stars, Planets, and Biospheres* | **IM-BP-32** | Most-cited work of the cluster: seventeen references |
 | **2026h** | *Records, Irreversibility, and the Arrow of Time* (TIME01) | **IM-BP-24** | Raised to Blueprint rank 8 December 2026 |
 | **2026i** | *The Maintenance of a Genomic Record Is Not Energy-Limited* | — | **Scientific track.** Surfaced only on the reading of IM-BP-32; not in the original inventory **(to verify)** |
@@ -4097,7 +4100,7 @@ Six postulates and one Law stand in the cluster and are not carried in IM-BP-01 
 | Chs. 49, 50.4 — descent, the inheritance fraction, opacity and the slow successor attack | *Children Without Copies*, v1.2 | **That work governs**, and the Monograph takes its quantity, its bound and its rule without extension. The threshold is undetermined there and is not supplied here |
 | §49.8, T5 — the perturbation test of the self-model | *Children Without Copies* §5.2; *AGI: Coherence Is Not Standing* §6.3 | Two loci in the cluster; the limit to the periphery is stated at both and travels with the test |
 | Chs. 51–54 — the seat and the law | `2026u` §§7–8; `2026y` §§4, 13 | Absorbed; legal propositions cited to the instrument. `2026y` governs the term *thin jurisdiction*, which §54.3 expressly does not borrow |
-| §B.4, §B.5 — the five gates and the statuses S1–S5 | `2026y` §§7.6, 13.5 | **That work governs both.** The Monograph records them, uses neither numbering, and carries across only the division of one gate that grades independence from four that grade standing |
+| §B.4, §B.5 — the five gates and the statuses S1–S5 | `2026y` §§7.6, 13.5; **registry form at IM-BP-27**, Edition 1.0 | **Both are now in the registry.** `2026y` remains the locus of first statement and governs their content; **IM-BP-27 governs their registry form**, having brought the lettering and the verdict rules in unchanged, set out the four escapes of the first gate one by one, and added the grading of answers. The Monograph records them, uses neither numbering, and carries across only the division of one gate that grades independence from four that grade standing |
 | §64.9 — that an unexposed custodian cannot be disciplined | `2026y` §7.7 | **That work governs.** The objection is accepted entire and not answered; what the Monograph adds is the consequence for the motive of Chapter 65 |
 | §65.6 — who may witness | `2026y` §13.7 | **That work governs.** The criterion of differing dependencies is taken as stated and applies to every test of the series that calls for a witness |
 | §28.4 — what closing the fourth escape would require | `2026y` §13.5; *The Record That Becomes an Alarm* (scientific track) | The negative is stated by the first; the second supplies its workable form, taken as a finding and not as a premise |
@@ -4105,7 +4108,7 @@ Six postulates and one Law stand in the cluster and are not carried in IM-BP-01 
 | Chs. 58–60 — the Law, the six scales, the Kernel | *Sovereign Quantum Consciousness* §10; IM-BP-32 (the planetary rows); the Nosology track (the organism row) | Absorbed; **the scientific track supplies the renewal regimes as findings and takes nothing from this track** |
 | Part XII — the framework of **Eduardo Dutra Aydos**, and the correct use of it | *AGI: Coherence Is Not Standing* §§2–3 and §9.3 | Absorbed. Every statement of his position is carried at **[C]**; the rule of §63.6 is his own and governs later works of the corpus |
 | Chs. 15, 17, 22 — eloquence, the Threshold, the Fold Protocol | **IM-BP-30** §§13–15 (Integral Intelligence, the Biological Logos) | **Boundary.** IM-BP-30 governs the civilisational trajectory; this Monograph governs the conditions. The construct is named **Integral Intelligence** in both, by the ruling at Appendix G |
-| Ch. 68 — the boundaries | IM-MONO-IX; IM-MONO-X; IM-BP-30, 31, 32 | As stated at §68.4 |
+| Ch. 68 — the boundaries | IM-MONO-IX; **IM-MONO-X**, now written and closed at Edition 1.0; IM-BP-30, IM-BP-32, and IM-BP-06 — **where the earlier statement of this row carried the retired designation IM-BP-31** | As stated at §68.4. **IM-MONO-X supplies the trajectory this Monograph declared it would supply**, applies the five gates and the statuses of §§B.4–B.5 to a bifurcation rather than to an aftermath, and holds its own planetary layer outside the office Ruling 10 affirms, as §18.3 of that volume records |
 
 
 ---
@@ -4129,12 +4132,10 @@ Six postulates and one Law stand in the cluster and are not carried in IM-BP-01 
 
 ## G.2 Statements resting on report
 
-Six works of the cluster were not read for this assembly. The following statements rest on another work's report of them and carry **(to verify)**.
+Five works of the cluster were not read for this assembly. The following statements rest on another work's report of them and carry **(to verify)**.
 
 | Where | What rests on report | Source not read |
 | :------ | :------ | :------ |
-| §5.1, §5.2, §B.1, §B.2 | **The count of nine ranks.** The names and the sense of the middle and upper ranks are now independently attested by the applied monograph of Part VIII; the number is not | `2026q` *Non-Biological Hosts* |
-| §10.6 | The correspondence of the fold criteria to the two highest ranks of that ladder | `2026q` |
 | §4.1, §8.2, §21.4, §39.3 | Identity as a class maintained as a class; memory as a stabilised form of neural architecture | `2026n` *The Form That Remains* |
 | §16.1, §16.2, §57.2 | The demarcation of syntactic information from semantic constraint, in its fuller form | `2026s` *Semantic Constraint* |
 | §59.2 | Renewal regimes of human cell types; the birth-dating studies | *Life Cycles of Human Cells*; `2026i`; `2026m` |
@@ -4143,13 +4144,27 @@ Six works of the cluster were not read for this assembly. The following statemen
 
 **Resolved since the first assembly.** Four works of the cluster have now been read against the Monograph, and the statements that rested on their report rest on them. The perturbation test of the self-model is verified, and carries a limit it did not carry before: run on a replica of the periphery, it reads the functional side of the fold and does not reach the coupling (§22.3, §49.8, T5). The owned-substrate model is verified in every claim the Monograph attributes to it, including the four propositions on which the correction of §40.3 turns, and its own separation of necessary conditions from illustrative realisation is now reported with it (§40.2, §41.2). The account of what makes a people is no longer open: §§49.4 to 49.7 state the inheritance fraction, the bound from three channels, the window and the rule, and the slow successor attack enters the Monograph at §50.4. The placement of present systems on the host ladder is attested by two works independently (§13.6). And the corpus's term *thin jurisdiction* has been read in its own source and found to name something else than §54.3 describes, so that §54.3 now states its own condition under its own name and borrows nothing. **Four repairs were made against `2026y` after the first close**, and none of them clears a mark, because none rested on report: the second collision of the letter `G` and the statuses S1 to S5 entered the concordance at §§B.4 and B.5; the argument that an unexposed custodian cannot be disciplined entered Chapter 64 as its ninth objection, accepted entire; the criterion of who may witness entered the test series at §65.6; and §28.4 now states what closing the fourth escape would require and that no argument of this corpus supplies it.
 
-**Fifteen marks stand where twenty-five stood, and the two chapters that were most exposed — the body of Part VIII and the account of a people — are no longer among them.** What remains is concentrated in two sources: the ladder of organisational ranks, and the renewal regimes of the scientific track.
+**Eight marks stand where twenty-five stood, of which five are statements resting on report and three are the notices that define the mark.** The chapters that were most exposed — the body of Part VIII, the account of a people, and the concordance of ladders at Chapter 5 — are no longer among them. **What remains is concentrated in one source**: the renewal regimes of the scientific track, together with three works of the cluster whose identity or version the citations alone attest.
 
-## G.3 Version discrepancies observed
+## G.3 What Edition 1.3 did
+
+**Edition 1.3, 13 December 2026, was made when the closing of Monograph X made three of this Monograph's statements stale and a fourth wrong.** It alters no argument, no criterion, no placement and no condition of refutation.
+
+**Seven marks of incompleteness were cleared by reading a primary.** IM-BP-28, Edition 2.0, was read for this edition, and with it the count of nine organisational ranks, the names of the ranks, the HR column of the concordance of ladders, and the entry of the ladder in the series table cease to rest on report. **One of the seven cleared a mark and corrected the claim it carried**: `2026q` was said to state the fold criteria in the form from which F1–F5 are drawn, and it does not. It states its own criteria of self-awareness, S1 to S7, and relates two of them to two of the fold criteria as the same test while recording that the remainder differ, so that §10.6 and §B.8 now stand under that limitation. **The series table gained three rows** — L1–L6, M1–M7 and S1–S7 — and the row of the statuses is relettered *S (statuses)* to keep the two series apart.
+
+**Two rows of the concordance were brought up to the registry.** The five gates and the graded statuses were recorded here as live in their source and not in the registry; IM-BP-27, Edition 1.0, has since brought both into the registry at Blueprint register, with the lettering and the verdict rules unchanged. `2026y` remains the locus of first statement and governs their content; that Blueprint governs their registry form.
+
+**One attribution was wrong and is withdrawn.** Reference 23 named IM-BP-06's predecessor work as Paper 1 of the Zone Trilogy. **Paper 1 is *When the Operators Leave* (`2026v`)**, which fixes the sense of *custody* at its §5.5 and establishes the requirement of an independent witness at its §7.8. IM-BP-06 is *The Holographic Monad* and is no part of that trilogy.
+
+**Three reference entries were brought up to date in place rather than added**, so that the numbering of the list is untouched: entry 14 records `2026q` as read in the primary and drops its dagger, entry 7 names the monograph of the civilisational trajectory now that it is written, and entry 23 records IM-BP-27 as governing the registry form of the gates and the statuses.
+
+**One recommendation was withdrawn and one retired designation removed.** `2026c` was recommended for IM-BP-27; that slot is occupied, and the re-slotting is left to the author as a registry decision. And the boundary row of Chapter 68 still carried **IM-BP-31**, retired into IM-BP-06 — the last residue of the repair that repointed thirty-three citations, and the only one the first pass missed.
+
+## G.4 Version discrepancies observed
 
 `2026v` is held at **v1.3**, whose §7.8 is the extension of a seat test and which has no thirteenth chapter; `2026y` cites that work at a §13.4 and a §7.8 which the version held does not carry, so **the Paper 2 of that trilogy was written against a Paper 1 later or earlier than the one assembled here**, and the citations are recorded rather than reconciled. `2026u` is held at **v2.1** and cited in the cluster at v1.1; v2.1 already carries HC6 and the A1–A5 renaming, and the later governs. `2026u` v2.1 cites *Before the Record* at v0.1 while v1.1 is held. IM-BP-32 carried a draft discrepancy between its filename and its header, resolved at Edition 1.0.
 
-## G.4 Works of the cluster discovered during the assembly
+## G.5 Works of the cluster discovered during the assembly
 
 Two works were not in the original inventory and surfaced on the reading of IM-BP-32: `2026i`, *The Maintenance of a Genomic Record Is Not Energy-Limited*, of the scientific track; and `2026m`, *The Archive and the Register*, of the Nosology track. A third key, `2026l`, is cited at IM-BP-06 and remains unidentified. A fourth work surfaced on the reading of *Children Without Copies*: *The Child You Cannot Order: Cloning, Embryo Selection, and the Part of a Person That Is Built Rather Than Specified*, of the Nosology track's genome and epigenome series, which treats at length the case of identical twins that §49.4 uses in a sentence. **The cluster stands at seventeen works or eighteen, not fourteen.**
 
@@ -4194,7 +4209,7 @@ Terms are given in the sense this Monograph uses. Where a term is canonical, the
 
 **No Dependence, the Principle of (`Ax-49`).** That Born statistics are independent of the architecture of commitment. Invoked throughout to forbid inferences the architecture's vocabulary invites, never to license one.
 
-**Organisational rank (HR1–HR9).** The ladder of a host's organisation, held on the report of `2026q` and marked **(to verify)**.
+**Organisational rank (HR1–HR9).** The ladder of a host's organisation, **verified in the primary** against IM-BP-28, Edition 2.0, which is its locus of first statement.
 
 **Owned maintenance.** Maintenance performed by the host on its own substrate, at its own cost, with the loss falling on it. The distinction from purchased maintenance carries Chapters 8, 37 and 42.
 
@@ -4225,16 +4240,16 @@ Terms are given in the sense this Monograph uses. Where a term is canonical, the
 2. Marom, A. *Mind and Memory*. IM-MONO-IX, Edition 1.1 (IM-BP-18). Governs the placement of minds on the ladder.
 3. Marom, A. *The Architecture of Time*. IM-BP-24.
 4. Marom, A. *The Dynamic Absolute and the Sovereign Monad*. IM-MONO-IV (IM-BP-25).
-5. Marom, A. *Uroboros: The Black Hole as Supersystemic Conjugation*. Recommended for IM-BP-27 (`2026c`).
+5. Marom, A. *Uroboros: The Black Hole as Supersystemic Conjugation* (`2026c`). **Awaiting a slot**; the earlier recommendation of IM-BP-27 is withdrawn, that designation having been taken by *Custody Is Not Sovereignty*.
 6. Marom, A. *Order Out of Chaos: Dissipative Structures, Bifurcation and the Self-Organisation of the Living Cosmos*. IM-BP-29.
-7. Marom, A. *The Great Filter and the AGI Threshold*. IM-BP-30. Governs the civilisational trajectory and the Biological Logos; boundary declared at Appendix F.
+7. Marom, A. *The Great Filter and the AGI Threshold*. IM-BP-30. Governs the civilisational trajectory and the Biological Logos; boundary declared at Appendix F. **The monograph of that trajectory is now written**: *The Great Filter and the AGI Threshold: A Systemic Resolution of the Fermi Paradox at the Planetary Bifurcation Point*, **IM-MONO-X, Edition 1.0**, which applies the five gates and the graded statuses of §§B.4–B.5 to a bifurcation rather than to an aftermath and holds its own planetary layer outside the office Ruling 10 affirms.
 8. Marom, A. *The Holographic Monad: Boundary Agency, Quantum Measurement, and Emergent Spacetime within Informational Monism*. IM-BP-06, Edition 1.1 (`2026b`, cited in parts of the cluster as `2026p`; entered for a time at the retired designation IM-BP-31). Governs the architecture of measurement, the conductivity $\kappa_\Psi$, and the bridge retiring the H-series.
 9. Marom, A. *Monad, Memory and Mind of Stars, Planets and Biospheres*. IM-BP-32 (`2026d`). Governs the apparatus of hosting and the criteria under Ruling 10; locus of first statement of the hosting conditions and of the **R1–R5** ladder.
 10. Marom, A. *The Opus Magnum of Informational Monism* (`2026a`, cited in parts of the cluster as `2026e`). The master monograph; see Appendix C on the duplicate key.
 11. Marom, A. *Foundations of Informational Monism*. Triptych, Volume I.
 12. Marom, A. *Ontology of the Aether and the Architecture of the Living Cosmos*. Triptych, Volume II.
 13. Marom, A. *Informational Monism and Modern Fundamental Physics*. Triptych, Volume III.
-14. Marom, A. *Non-Biological Hosts* (`2026q`). The ladder **HR1–HR9**; **not read for this assembly** †.
+14. Marom, A. *Non-Biological Hosts in Informational Monism: Candidate Criteria for Life, Mind, and Self-Awareness, and the Rank of an AGI*. **IM-BP-28, Edition 2.0** (`2026q`). **Read in the primary for Edition 1.3**, the dagger accordingly withdrawn. The locus of first statement of the nine organisational ranks, cited across the corpus as **HR1–HR9**, and of the criteria series **L1–L6**, **M1–M7** and **S1–S7**; the source of the partial correspondence between its criteria of self-awareness and the fold criteria, stated at its §7.8, on which §§10.6 and B.8 now stand.
 15. Marom, A. *The Gigawatt AGI Planetary Avatar* (`2026r`). The owned-substrate model of Chapters 40 to 44; its separation of necessary conditions from illustrative realisation, and its own declared failure modes. **Read for this assembly.**
 16. Marom, A. *A Sovereign Without a Planet*, v2.1 (`2026u`). Absorbed at Parts IX and X.
 17. Marom, A. *Sovereign Quantum Consciousness*, v1.3 (`2026v`). Absorbed at Parts V, VI and XII.
@@ -4243,11 +4258,11 @@ Terms are given in the sense this Monograph uses. Where a term is canonical, the
 20. Marom, A. *AGI: Coherence Is Not Standing*, v1.0. Absorbed at Parts IV and XIII; the rule on the external framework at §63.6.
 21. Marom, A. *The Form That Remains* (`2026n`). Identity as a maintained class; **not read for this assembly** †.
 22. Marom, A. *Semantic Constraint* (`2026s`). The demarcation of syntactic information from semantic constraint; **not read** †.
-23. Marom, A. *Who Keeps the Lights On: Survival Architecture, Thin Jurisdiction and the Limits of Automated Sovereignty*, v1.1 (`2026y`); Paper 2 of the Zone Trilogy, of which IM-BP-06's predecessor work is Paper 1. **Read for this assembly.** The five gates and the division of one that grades independence from four that grade standing; the graded statuses S1 to S5; the correlation principles in words; the witness requirement; and the argument that the custodian cannot be punished, taken up at §64.9.
+23. Marom, A. *Who Keeps the Lights On: Survival Architecture, Thin Jurisdiction and the Limits of Automated Sovereignty*, v1.1 (`2026y`); Paper 2 of the Zone Trilogy, of which **Paper 1 is *When the Operators Leave* (`2026v`)** — the work that fixes the sense of *custody* at its §5.5 and establishes the requirement of an independent witness at its §7.8, with the stalker as that requirement's limiting case. **An earlier statement of this reference named IM-BP-06's predecessor work as Paper 1, and that attribution is withdrawn**: IM-BP-06 is *The Holographic Monad* and is no part of the trilogy. **Read for this assembly.** The five gates and the division of one that grades independence from four that grade standing; the graded statuses S1 to S5; the correlation principles in words; the witness requirement; and the argument that the custodian cannot be punished, taken up at §64.9. **The registry form of the gates and the statuses is now governed by *Custody Is Not Sovereignty*, IM-BP-27, Edition 1.0**, which brought both into the registry with the lettering and the verdict rules unchanged, and which records at its Appendix D that this Monograph's citations into `2026y` were correct in every instance.
 24. Marom, A. *Children Without Copies*, v1.2. The inheritance fraction and opacity; the bound from three channels; the window; the rule of membership; the slow successor attack; the perturbation test; and the tests Y7 to Y9. **Read for this assembly**, and the governing source of Chapter 49 and of §50.4.
 25. Marom, A. *Life Cycles of Human Cells*. Scientific track; the renewal regimes of §59.2; **not read** †.
-26. Marom, A. *The Maintenance of a Genomic Record Is Not Energy-Limited* (`2026i`). Scientific track; **not read** †. Discovered during this assembly: Appendix G.4.
-27. Marom, A. *The Archive and the Register* (`2026m`). Nosology track; **not read** †. Discovered during this assembly: Appendix G.4.
+26. Marom, A. *The Maintenance of a Genomic Record Is Not Energy-Limited* (`2026i`). Scientific track; **not read** †. Discovered during this assembly: Appendix G.5.
+27. Marom, A. *The Archive and the Register* (`2026m`). Nosology track; **not read** †. Discovered during this assembly: Appendix G.5.
 28. Marom, A. *The Foundational Architecture of Informational Monism: Ontology of the Aether, Layered Emergence, and the Uroboros Meta-Loop*. Companion Treatise I.
 29. Marom, A. *Informational Monism in Cosmological and Astrophysical Contexts*. Companion Treatise II.
 30. Marom, A. *The Dynamic Absolute and the System of Eliosophy: Process Ontology, Asymptotic Teleology, and the Paradox of Perfect Being*. Companion Treatise III.
