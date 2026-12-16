@@ -1,5 +1,7 @@
 # The Artificial Host
 
+**Corpus Release 4.2** · Monograph series · final state of 14 December 2026
+
 ## Mind, Exposure and the Standing of AGI
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher

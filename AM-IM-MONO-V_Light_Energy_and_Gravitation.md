@@ -1,5 +1,7 @@
 # Light, Energy, and Gravitation in Informational Monism
 
+**Corpus Release 4.2** · Monograph series · final state of 14 December 2026
+
 ## A Philosophical and Physical Study of Manifestation, Efficacy, and Directive Architecture
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  

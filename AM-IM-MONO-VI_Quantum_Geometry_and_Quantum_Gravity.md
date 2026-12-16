@@ -1,4 +1,7 @@
 # **Quantum Geometry and Quantum Gravity: The Ground of Space**
+
+**Corpus Release 4.2** · Monograph series · final state of 14 December 2026
+
 ### **What the Programmes Take as Given, What Gravity Does to Records, and Why Recovering Distances Is Not Recovering Gravitation**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher

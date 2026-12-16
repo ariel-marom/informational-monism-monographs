@@ -1,4 +1,7 @@
 # **The Nature of Time: Trialogue of Science, Philosophy, and Religion**
+
+**Corpus Release 4.2** · Monograph series · final state of 14 December 2026
+
 ### **An Original Systematic Ontology of Temporality within the Paradigm of Informational Monism: Beyond the Wheel and the Line: Toward a Causal Ontology of Time**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  

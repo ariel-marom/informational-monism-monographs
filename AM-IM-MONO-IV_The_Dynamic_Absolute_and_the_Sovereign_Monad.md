@@ -1,5 +1,7 @@
 # The Dynamic Absolute and the Sovereign Monad
 
+**Corpus Release 4.2** · Monograph series · final state of 14 December 2026
+
 ## The Fundamental Ontology of Informational Monism — From the Inexhaustible Horizon to One Actual World
 
 **Ariel Marom**

@@ -1,13 +1,16 @@
 # **The Planetary Bifurcation Point**
 
-## **Self-Organisation, the Great Filter, and the Passage of an AGI Civilisation**
+**Corpus Release 4.2** · Monograph series · final state of 14 December 2026
+
+## **Self-Organisation, the Fermi Paradox, the Great Filter, and the Passage of an AGI Civilisation**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher
 marom.ariel@gmail.com · ORCID: 0009-0003-1095-9530
 Academia: https://ariel.academia.edu/ArielMarom · LinkedIn: https://www.linkedin.com/in/ariel-marom-1612a510/
 
 **Monograph X** · Edition 1.0 · Corpus of Informational Monism
-**Basis:** IM-BP-27, IM-BP-29, IM-BP-30 · **Canon:** IM-BP-01, Edition 2.0 · **Registry:** IM-BP-00
+**Basis:** IM-BP-27, IM-BP-29, IM-BP-30 · **Registry:** IM-BP-00
+**Canon of record:** *General Theory of Informational Monism: The Living Architecture of Reality*, Monograph GT, Edition 2.4 · **Loci of this volume verified against:** IM-BP-01, *The Living Architecture of Reality*, Edition 2.0
 *The volume of civilisational projection. Monograph XI supplies the conditions; this work supplies the trajectory.*
 
 <!-- DOI: pending -->
@@ -2228,12 +2231,14 @@ Each narrowing of the permitted reading in Parts I and II incurred a debt payabl
 
 | Work | Version read | Words |
 |:--|:--|--:|
-| IM-BP-01 *The Living Architecture of Reality* | **Edition 2.0** (the canon) | — |
+| IM-BP-01 *The Living Architecture of Reality* | **Edition 2.0**, the statement of the canon read for this volume | — |
 | IM-BP-29 *Order Out of Chaos* | Edition 1.0, read 9 December 2026 | 25,677 |
 | IM-BP-30 *The Great Filter and the AGI Threshold* | Edition 1.0, read 9 December 2026 | 22,135 |
 | IM-BP-27 *Custody Is Not Sovereignty* | Edition 1.0, read 10 December 2026 | 25,877 |
 
 **Note of record.** The version column exists because a defect arose in a sibling volume from working against a superseded edition of a source. **Every entry above was checked against the file read, by title *and* word count, before the first word of this volume was written, and again before Part IV.** A second file bearing IM-BP-29's title is present at 22,174 words and is a superseded draft; it was not used.
+
+**Canon of record, ruling of 14 December 2026.** The canon exists in two statements: IM-BP-01, *The Living Architecture of Reality*, Edition 2.0, and the Monograph *General Theory of Informational Monism*, Edition 2.4. The registry AM-IM-BP-00 names the Monograph as the canon of record. **Every axiom locus cited in this volume stands at the same place in both statements**, and the two differ only in that the Monograph's register opens one further extension slot, `E-29`, which this volume neither uses nor cites. The verification recorded above was therefore carried out against IM-BP-01, Edition 2.0, and is unaffected by the ruling.
 
 ---
 
@@ -2294,7 +2299,7 @@ A joint is a declared relation that is **not** a derivation: the volumes share a
 
 ### I. Works of the Corpus of Informational Monism
 
-1. Marom, A. *The General Theory of Informational Monism*. IM-BP-01, Edition 2.0 (Monograph 00).
+1. Marom, A. *General Theory of Informational Monism: The Living Architecture of Reality*. Monograph GT, Edition 2.4 — the canon of record. Earlier statement of the same canon: *The Living Architecture of Reality*, IM-BP-01, Edition 2.0, against which the loci of this volume were verified.
 2. Marom, A. *Order Out of Chaos: Dissipative Structures, Quantum Mutagenesis and the Fermi Paradox*. IM-BP-29, Edition 1.0.
 3. Marom, A. *The Great Filter and the AGI Threshold*. IM-BP-30, Edition 1.0.
 4. Marom, A. *Custody Is Not Sovereignty: Exposure, Corrigibility, and the Standing of AGI After a Civilisational Break*. IM-BP-27, Edition 1.0.

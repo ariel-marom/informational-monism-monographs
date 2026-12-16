@@ -1,5 +1,7 @@
 # The Architecture of Matter
 
+**Corpus Release 4.2** · Monograph series · final state of 14 December 2026
+
 ## Forces, Chemical Elements and Cosmic Wholes in Informational Monism
 
 **Ariel Marom**
