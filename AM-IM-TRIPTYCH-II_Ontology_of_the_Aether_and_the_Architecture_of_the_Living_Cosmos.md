@@ -1,5 +1,7 @@
 # Ontology of the Aether and the Architecture of the Living Cosmos
 
+**Corpus Release 4.2** · Monograph series · final state of 14 December 2026
+
 ## Monadology, Meaning and the Meta-Loop of the Uroboros
 
 ### From the Dynamic Absolute and the Fractal Void to Recursive Monads, Causal Qualitet and the Ascending Spiral

@@ -1,5 +1,7 @@
 # Informational Monism and Modern Fundamental Physics
 
+**Corpus Release 4.2** · Monograph series · final state of 14 December 2026
+
 ## Quantum Fields, Quantum Information, Quantum Gravity, Strings, the Multiverse and Cosmology
 
 ### A Constructive Bridge, a Dialectical *Aufhebung*, and the Theory in Its Own Voice

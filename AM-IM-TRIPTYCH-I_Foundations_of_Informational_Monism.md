@@ -1,5 +1,7 @@
 # Foundations of Informational Monism
 
+**Corpus Release 4.2** · Monograph series · final state of 14 December 2026
+
 ## Epistemology, Emergent Reality and Quantum Constraints
 
 ### From Pre-Geometric Differentiation to Emergent Spacetime, Records and the Physical Bounds of Actuality
